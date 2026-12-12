@@ -22,6 +22,7 @@ html, body {
     
 }
 
+
 .title-block {
     margin-top: 120px;
     margin-left: 40px;
@@ -702,9 +703,9 @@ h2.il-numero-zero-titolo {
 }
 
 .manifesto-left {
-    margin-top: 7rem;
+    margin-top: 0;
   position: sticky;
-  top: 6rem; 
+  top: 10rem; 
   font-family: 'Inter Tight', system-ui, sans-serif;
   color:#9C8B45;
 }
@@ -718,7 +719,7 @@ h2.il-numero-zero-titolo {
 }
 
 .manifesto-right {
-    margin-top: 7rem;
+    margin-top: 2rem;
     margin-bottom: 7rem;
   display: flex;
   flex-direction: column;
@@ -754,7 +755,7 @@ h2.il-numero-zero-titolo {
   border-top: 1px solid rgba(206, 170, 112, 0.5);
   }
 
-.header-manifesto {
+.header-menu {
     background-color: black;
     color:#EDE3D3;
     background-size: cover;
@@ -762,25 +763,27 @@ h2.il-numero-zero-titolo {
     background-repeat: no-repeat;
     width: 100%;
     height: auto;
-    position: relative;
+    position: sticky;
+    top: 0; /* distanza dal bordo alto dello schermo */
+    z-index: 1000; /* header sopra a tutti gli altri elementi */
 }
 
-.header-manifesto .main-nav a,
-.header-manifesto .main-nav a:visited,
-.header-manifesto .main-nav a:active,
-.header-manifesto .newsletter-area a,
-.header-manifesto .newsletter-area a:visited,
-.header-manifesto .newsletter-area a:active {
+.header-menu .main-nav a,
+.header-menu .main-nav a:visited,
+.header-menu .main-nav a:active,
+.header-menu .newsletter-area a,
+.header-menu .newsletter-area a:visited,
+.header-menu .newsletter-area a:active {
     color: #EDE3D3;
     text-decoration: none;
 }
 
-.header-manifesto .main-nav a:hover {
+.header-menu .main-nav a:hover {
     color: #9C8B45;
     text-decoration: none;
 }
 
-.header-manifesto .newsletter-area a:hover {
+.header-menu .newsletter-area a:hover {
     color: #9C8B45;
     text-decoration: none;
 }
@@ -837,4 +840,42 @@ input[type=submit]:hover {
   opacity: 0.8;
 }
 
+/* cinebattiamo */
+.mappa-section {
+    background-color: #EDE3D3;
+    padding: 40px 20px 50px; 
+    overflow: visible;
+}
+
+.mappa-header {
+   margin-left: 20px;
+   margin-top: 20px;
+}
+.mappa-header h1 {
+    font-family: 'Inter Tight', system-ui, sans-serif;
+  font-weight: 800;
+  font-size: clamp(60px, 7vw, 145px);
+   color:#5B2B3D;
+}
+
+.mappa-header p {
+    font-family: 'IBM Plex Mono', 'Courier New', monospace;
+    font-size: 20px;
+    color: #5B2B3D;
+}
+
+a.nodo-svg,
+a.nodo-svg:visited,
+a.nodo-svg:active {
+    text-decoration: none;
+}
+
+a.nodo-svg:hover rect {
+    fill: #5B2B3D;      
+    stroke: #EDE3D3;    
+}
+
+a.nodo-svg:hover text {
+    fill: #EDE3D3;     
+}
 
