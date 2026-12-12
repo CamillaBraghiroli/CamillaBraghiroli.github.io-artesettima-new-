@@ -806,7 +806,7 @@ form {
 }
 
 
-input[type=text], input[type=submit] {
+.newsletter-section input[type=text], input[type=submit] {
   width: 100%;
   padding: 12px;
   margin: 8px 0;
@@ -815,7 +815,7 @@ input[type=text], input[type=submit] {
   box-sizing: border-box;
 }
 
-input[type=text] {
+.newsletter-section input[type=text] {
     color: black;
     font-family: 'Inter Tight', system-ui, sans-serif;
     font-size: 18px;
@@ -894,3 +894,138 @@ a.nodo-svg:hover text {
   align-items: start; 
 }
 
+/* magazine */
+.magazine {
+    width: 75%;         
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 2.2rem;
+    position: center;
+}
+
+.compra-magazine {
+    background-color: #9C8B45;
+    padding: 6rem 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.informazioni-magazine {
+    max-width: 420px; 
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color:#5B2B3D;
+}
+
+.mag-title {
+    font-family: 'Inter Tight', system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin: 0 0 1.4rem 0;
+    color:#EDE3D3;
+}
+
+.mag-specs {
+    font-family: 'IBM Plex Mono', 'Courier New', monospace;
+    font-size: 16px;
+    line-height: 1.7;
+    letter-spacing: 0.03em;
+    margin-bottom: 1.4rem;
+    color:#fff;
+}
+
+.mag-price {
+    font-family: 'IBM Plex Mono', 'Courier New', monospace;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0.4rem 0 1.8rem 0;
+    color: #EDE3D3;
+}
+
+.mag-btn {
+    font-family: 'IBM Plex Mono', 'Courier New', monospace;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #EDE3D3;
+    background-color: transparent;
+    border: 1px solid #EDE3D3;
+    padding: 14px 36px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.mag-btn:hover {
+    background-color:#5B2B3D;
+    border-color: #9C8B45;
+    color: #EDE3D3;
+}
+
+
+/* sezione nascosta */
+.festival {
+    background-image: url(../imgs/background-festival.webp);
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+
+.festival h1 {
+ color: rgb(231, 218, 37);
+ font-family: 'Inter Tight', system-ui, sans-serif;
+    font-weight: 800;
+    font-size: 90px;
+}
+.festival h2 {
+color: rgb(231, 218, 37);
+font-family: 'Inter Tight', system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 55px;
+    margin-top: 6px;
+}
+.festival p {
+color: rgb(231, 218, 37);
+font-family: 'IBM Plex Mono', 'Courier New', monospace;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+
+.fest-btn {
+    display: inline-block;   
+    font-family:'IBM Plex Mono', 'Courier New', monospace;
+    letter-spacing: 0.08em;    
+    padding: 15px 35px;  
+    color:darkslategrey;
+    text-decoration: none;
+    background: white;
+    margin-top: 30px;
+    border: 1px solid rgb(231, 218, 37);
+    cursor: pointer;
+    display:block;
+    transition: all 0.3s ease;
+    width: fit-content; 
+}
+.fest-btn:active {                     
+    transform: translateY(5px);
+}
+
+.fest-btn:hover {
+    color: black;
+    background-color: rgb(231, 218, 37);
+    border: 1px solid black;
+}
