@@ -630,14 +630,6 @@ h2.il-numero-zero-titolo {
     backface-visibility: hidden;
 }
 
-/* Le colonne che scendono partono spostate in alto per riempire lo schermo dall'inizio */
-.colonna-giu {
-    transform: translateY(-45%);
-}
-
-.colonna-su {
-    transform: translateY(0%);
-}
 
 .scheda-regista {
     position: relative;
@@ -842,26 +834,26 @@ input[type=submit]:hover {
 
 /* cinebattiamo */
 .mappa-section {
-    background-color: #EDE3D3;
-    padding: 40px 20px 50px; 
+    background-color:#5B2B3D;
+    padding: 6rem 8%;
     overflow: visible;
 }
 
 .mappa-header {
    margin-left: 20px;
-   margin-top: 20px;
+   margin-top: 5px;
 }
 .mappa-header h1 {
     font-family: 'Inter Tight', system-ui, sans-serif;
   font-weight: 800;
   font-size: clamp(60px, 7vw, 145px);
-   color:#5B2B3D;
+   color:#EDE3D3;
 }
 
 .mappa-header p {
     font-family: 'IBM Plex Mono', 'Courier New', monospace;
     font-size: 20px;
-    color: #5B2B3D;
+    color:#EDE3D3;
 }
 
 a.nodo-svg,
@@ -871,11 +863,34 @@ a.nodo-svg:active {
 }
 
 a.nodo-svg:hover rect {
-    fill: #5B2B3D;      
+    fill:#9C8B45;      
     stroke: #EDE3D3;    
 }
 
 a.nodo-svg:hover text {
     fill: #EDE3D3;     
+}
+
+
+/* chi siamo */
+.gruppo-redazione {
+    width: 50vh;
+    height: 50vh;
+    margin-top: 1rem;
+}
+
+
+/* contatti */
+
+.contatti {
+  display: flex;
+  padding: 3rem 8%;
+  background-color: #5B2B3D;
+  width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 5rem;
+  align-items: start; 
 }
 
