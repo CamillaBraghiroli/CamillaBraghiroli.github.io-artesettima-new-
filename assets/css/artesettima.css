@@ -482,6 +482,47 @@ h2.il-numero-zero-titolo {
 
 /* archivio */
 
+.registi-showcase {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.colonne-wrapper {
+  display: flex;
+  gap: 20px;
+  height: 100%;
+}
+
+.colonna {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 20px; 
+  width: 100%;
+}
+
+
+.colonna-su {
+  animation: scorri-su 25s linear infinite;
+}
+
+.colonna-giu {
+  animation: scorri-su 30s linear infinite reverse;
+}
+
+.colonna:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scorri-su {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
 .archivio-layout {
     display: flex;
     flex-direction: column;
