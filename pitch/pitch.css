@@ -20,6 +20,11 @@ h1 {
   font-size: 100px !important;
 }
 
+h3 {
+  font-size: 25px;
+  font-family: 'Inter Tight', system-ui, sans-serif;
+  text-align:left;
+}
 p {
   font-size: 18px;
   text-align: center;
