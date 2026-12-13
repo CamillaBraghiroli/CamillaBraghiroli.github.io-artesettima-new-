@@ -1,0 +1,71 @@
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    overflow-x: hidden;
+}
+body {
+  background-color: #EDE3D3;
+}
+
+
+h1 {
+  font-size: 36px;
+  text-align: center;
+  font-variant: all-small-caps;
+  color: #5B2B3D;
+  font-family: 'Inter Tight', system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 100px !important;
+}
+
+p {
+  font-size: 18px;
+  text-align: center;
+  font-family: 'Inter Tight', system-ui, sans-serif;
+  font-size: 20px;
+}
+
+.reveal .slides section {
+    max-height: 90vh;
+    overflow-y: auto !important;
+}
+
+.reveal .slides section img {
+    max-height: 45vh;
+    width: auto;
+}
+
+div.slide {
+    max-width: 900px !important;         
+    margin: 0 auto !important;  
+    padding: 40px 25px 80px !important;
+    text-align: center !important;
+}
+
+div.slide img {
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+
+div.slide h1,
+div.slide h2 {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    text-align: center !important;
+}
+
+div.slide ul li,
+div.slide ol li,
+div.slide ul li p,
+div.slide ol li p {
+    text-align: left !important;
+    margin-left: 0 !important;
+}
