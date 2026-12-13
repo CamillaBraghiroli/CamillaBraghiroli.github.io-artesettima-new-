@@ -1144,3 +1144,135 @@ font-family: 'IBM Plex Mono', 'Courier New', monospace;
     color: #9C8B45;          
     text-decoration: none;
 }
+
+
+/* mosaico */
+.bento-grid {
+    display:grid;
+    width: 100%;                          
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 350px;
+    gap: 0.75em;
+    background-color: black;
+    grid-template-areas:
+        "art1 art2 art2 art3"
+        "art1 art4 art5 art5"
+        "art6 art6 art7 art8"
+        "art9 art9 art7 art10"
+        "art11 art12 art13 art14"
+        "art11 art15 art15 art14";
+}
+
+.tassello img {
+    position: absolute;
+    inset: 0;                 
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         
+    z-index: 1;
+    transition: transform 0.4s ease;
+}
+
+.tassello:hover img {
+    transform: scale(1.04);
+}
+
+.tassello::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.60) 0%,
+        rgba(0, 0, 0, 0.1) 55%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    z-index: 2;
+}
+
+.tassello {
+    position: relative;         
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;    
+    overflow: hidden;
+    text-decoration: none;        
+    padding: 25px;
+}
+
+.tassello-testo {
+    position: relative;
+    z-index: 3;
+}
+
+.tassello-testo h2 {
+    font-family: 'Inter Tight', system-ui, sans-serif; 
+    letter-spacing: 1px;
+    font-size: 23px;
+    color:#EDE3D3;
+    font-weight: 800;
+}
+
+.tassello-testo p {
+    color:#9C8B45;
+    font-family: 'IBM Plex Mono', 'Courier New', monospace;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.pagina-mosaico {
+    background-color: #000000;
+    position: relative;
+}
+
+.mosaico-section-title h1{
+  font-family: 'Inter Tight', system-ui, sans-serif; 
+  letter-spacing: 1px;
+  font-weight: 800;
+  background: transparent;
+  font-size: clamp(45px, 5vw, 110px);
+  margin: 0;
+  padding: 20px 40px;
+  color:#EDE3D3;
+}
+
+.mosaico-section-title {
+    position: sticky;
+    top: 120px;              
+    z-index: 100;
+    background: transparent;
+    justify-content: space-between;
+    align-items: center; 
+    display: flex;
+}
+
+
+.search-box-mosaico {
+    pointer-events: auto;
+}
+
+.search-box-mosaico input {
+    font-family: 'IBM Plex Mono', 'Courier New', monospace;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    color: #EDE3D3;
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(6px);
+    padding: 10px 16px;
+    border: 1px solid rgba(237, 227, 211, 0.3);
+    width: 240px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.search-box-mosaico input::placeholder {
+    color: rgba(237, 227, 211, 0.6);
+}
+
+.search-box-mosaico input:focus {
+    width: 290px;
+    border-color: #9C8B45;
+    background-color: rgba(0, 0, 0, 0.9);
+}
