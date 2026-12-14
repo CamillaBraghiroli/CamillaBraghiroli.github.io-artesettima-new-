@@ -52,11 +52,6 @@ class="title-slide slide section level1">
 
 ### **Color Scheme:**
 
-<img src="./media/image2.png"
-style="width:1.59233in;height:1.27642in" /><img src="./media/image3.png"
-style="width:1.62778in;height:1.26811in" /><img src="./media/image4.png"
-style="width:1.59828in;height:1.27605in" />
-
 ### **Sections:**
 
 - Landing page
@@ -96,22 +91,9 @@ style="width:1.59828in;height:1.27605in" />
 - **Featured Articles**
 
 Reference: Monocle
-
-<img src="./media/image5.png"
-style="width:5.05495in;height:2.90772in" />
-
 ---
 
 Bootstrap 5 Grid System
-
-<img src="./media/image6.png"
-style="width:6.34066in;height:1.79075in" />
-
-<img src="./media/image7.png"
-style="width:6.34028in;height:3.01555in" />
-
-<img src="./media/image8.png"
-style="width:5.02198in;height:0.78211in" />
 
 ---
 
@@ -121,14 +103,9 @@ text, showcasing scenes from the film being discussed.
 
 Credit: <https://www.youtube.com/watch?v=KD1Yo8a_Qis>
 
-<img src="./media/image9.png"
-style="width:6.69306in;height:4.91875in" />
 
 In the HTML, there are two identical containers placed side by side
 inside a larger wrapper to create the continuous-loop effect:
-
-<img src="./media/image10.png"
-style="width:6.69306in;height:1.93403in" />
 
 ---
 
@@ -136,21 +113,12 @@ style="width:6.69306in;height:1.93403in" />
 
 Reference: <https://bl8dbook.com/bl8d-vol1>
 
-<img src="./media/image11.png"
-style="width:2.98424in;height:1.65934in" />
-
-<img src="./media/image12.png"
-style="width:6.69306in;height:3.46806in" />
-
 ---
 
 - **Print magazine showcase**
 
 Bootstrap 5 Carousel:
 <https://www.w3schools.com/bootstrap5/bootstrap_carousel.php>
-
-<img src="./media/image13.png"
-style="width:6.69306in;height:4.17014in" />
 
 ---
 
@@ -201,15 +169,9 @@ SVG rectangle: <https://www.w3schools.com/graphics/svg_rect.asp>
 
 SVG text: <https://www.w3schools.com/graphics/svg_text.asp>
 
-<img src="./media/image14.png"
-style="width:6.69306in;height:2.16042in" />
-
 To center the text and the rectangle at the height of the line, I asked
 Gemini to create a formula for me that would simplify the process, which
 otherwise would have been done by trial and error:
-
-<img src="./media/image15.png"
-style="width:4.09517in;height:2.4945in" />
 
 ---
 
@@ -217,16 +179,10 @@ style="width:4.09517in;height:2.4945in" />
 it arranges articles in an interlocking mosaic layout, featuring a title
 search bar in the top right.
 
-<img src="./media/image16.png"
-style="width:4.34066in;height:2.68195in" />
 
 Credit: <https://www.youtube.com/watch?v=v0o1kV-qfVI>
 
-<img src="./media/image17.png"
-style="width:6.69306in;height:2.17014in" />
-
-I structured the layout using CSS: <img src="./media/image18.png"
-style="width:3.0989in;height:2.34066in" />
+I structured the layout using CSS:
 
 </div>
 
@@ -246,9 +202,6 @@ sticky) while the right side scrolls.
 
 Reference: <https://sanrita.ca/en/playground>
 
-<img src="./media/image19.png"
-style="width:4.50983in;height:2.51648in" />
-
 Pure CSS animation featuring 4 columns where portraits of famous
 directors scroll automatically in a continuous loop: the first and third
 columns scroll upwards, while the second and fourth scroll downwards.
@@ -264,20 +217,12 @@ transform: scale(1.04);
 At the top left, there is a button to return to the homepage, and on the
 top right, a search box.
 
-<img src="./media/image20.png"
-style="width:6.69306in;height:2.25694in" />
-
 To create the infinite loop, I asked Gemini and learned that achieving
 this effect requires setting a -50% translation, slowing down the
 downward-scrolling columns, and using @keyframes to gradually change
 from one set of CSS styles to another.
 
 <https://share.gemini.google/J9K5u3cBVk57>
-
-<img src="./media/image21.png"
-style="width:2.71429in;height:1.49754in" />\
-<img src="./media/image22.png"
-style="width:3.03297in;height:2.36583in" />
 
 </div>
 
@@ -289,9 +234,6 @@ class="title-slide slide section level1">
 **Bootstrap 5 Forms:**
 <https://www.w3schools.com/bootstrap5/bootstrap_forms.php>
 
-<img src="./media/image23.png"
-style="width:6.20206in;height:2.57143in" />
-
 </div>
 
 <div id="responsiveness" class="title-slide slide section level1">
@@ -302,9 +244,6 @@ style="width:6.20206in;height:2.57143in" />
 specifically for smartphones. On mobile devices, the regular columns are
 hidden using display: none, and this single column appears instead.
 
-<img src="./media/image24.png"
-style="width:3.67673in;height:4.36264in" />
-
 <img src="./media/image25.png" style="width:6.69306in;height:2.775in" />
 
 ---
@@ -313,43 +252,15 @@ style="width:3.67673in;height:4.36264in" />
 I customized the page layout for smartphones (one column) and tablets
 (two columns):
 
-<img src="./media/image26.png"
-style="width:3.10989in;height:1.78823in" />\
-<img src="./media/image27.png"
-style="width:1.46154in;height:3.6602in" />\
-<img src="./media/image28.png"
-style="width:1.93407in;height:2.36292in" />
-
 ---
 
 **Featured Articles:** on mobile, the position: sticky effect would
 cause the main article to scroll over the side cards, overlapping them,
 so I set position: static inside a media query:
 
-<img src="./media/image29.png"
-style="width:2.54317in;height:1.48352in" />
-
 ---
 
 **Some examples of smartphone responsiveness**
-
-<img src="./media/example4.jpeg"
-style="width:3.67673in;height:4.36264in" />
-
-\
-
-<img src="./media/example1.jpeg"
-style="width:3.67673in;height:4.36264in" />
-
-\
-
-<img src="./media/example2.jpeg"
-style="width:3.67673in;height:4.36264in" />
-
-\
-
-<img src="./media/example3.jpeg"
-style="width:3.67673in;height:4.36264in" />
 
 </div>
 
@@ -393,15 +304,6 @@ style="width:3.67673in;height:4.36264in" />
 
 Example of a dedicated section added for ArteSettima Fest 2026
 (currently hidden with display: none):
-
-<img src="./media/image30.png"
-style="width:5.56771in;height:2.92308in" />
-
-<img src="./media/image31.png"
-style="width:6.69306in;height:1.16667in" />
-
-<img src="./media/image32.png"
-style="width:2.98901in;height:1.32482in" />
 
 These can be updated with each year’s specific dates and names and made
 visible while the event is taking place.
@@ -449,8 +351,5 @@ Designing a dedicated mobile SVG for the CineBattiamo map, optimized for
 portrait orientation.
 
 Current view of the map on a smartphone in portrait orientation:
-
-<img src="./media/future-improvements.jpeg"
-style="width:3.67673in;height:4.36264in" />
 
 </div>
