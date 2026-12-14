@@ -541,15 +541,27 @@ h2.il-numero-zero-titolo {
   animation-duration: 0.4s;
 }
 
-@media (max-width: 767px) {
+@media only screen and (max-width: 600px) and (orientation: portrait) {
     .footer-1 {
         font-size: 13px;
+        order: 2;
+        width: auto;
     }
     .footer-3 {
         font-size: 10px;
+        order: 2;
+        width: auto;
+        text-align: right;
     }
     .footer-section{
         padding: 0 15px;
+        display: flex;
+        flex-wrap: wrap; /* le sezioni possono andare a capo*/
+        justify-content: space-between;
+    }
+    .footer-2 {
+        order: 1;
+        justify-content: center;
     }
     .social {
         gap: 10px;
