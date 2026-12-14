@@ -44,14 +44,14 @@ font-family: 'Inter Tight', system-ui, sans-serif;
 /* orientamento orizzontale */
 @media only screen and (max-width: 932px) and (max-height: 500px) and (orientation: landscape) {
 .title-block h2 {
-    font-size: 48px;
+    font-size: 52px;
 }
 }
 
 /* orientamento verticale */
 @media only screen and (max-width: 600px) and (orientation: portrait) {
 .title-block h2 {
-    font-size: 42px;
+    font-size: 46px;
 }
 }
 
@@ -78,6 +78,25 @@ font-family: 'Inter Tight', system-ui, sans-serif;
     position: relative;
     z-index: 10;
 }
+
+@media (max-width: 767px) {
+    .top-bar {
+        justify-content: space-between;
+        font-size: 10px;
+    }
+    .logo {
+        width: 75px;
+    }
+    .main-nav {
+        order: 3;          /* menu sotto logo e newsletter */
+        width: 100%;       /* occupa tutta la riga inferiore */
+        justify-content: center;
+        flex-wrap: wrap; /* fa andare sotto */
+        gap: 8px;
+        margin-top: 12px;
+    }
+}
+
 
 .main-nav a,
 .main-nav a:visited,
@@ -119,15 +138,13 @@ margin-top: 45px;
     white-space: nowrap;
 }
 
-.bottone {
-    display: inline-block;   
+.bottone {  
     font-family:'IBM Plex Mono', 'Courier New', monospace;
     letter-spacing: 0.08em;    
     padding: 15px 35px;  
     color: #EDE3D3;
     text-decoration: none;
     background: #9C8B45;
-    margin-top: 115px;
     margin-bottom: 50px; 
     border: 1px solid black;
     cursor: pointer;
@@ -712,7 +729,7 @@ h2.il-numero-zero-titolo {
     }
 
     .colonna-mobile-wrapper .colonna-unica {
-        animation: scorri-su 45s linear infinite;
+        animation: scorri-su 30s linear infinite;
     }
 }
 
@@ -744,6 +761,12 @@ h2.il-numero-zero-titolo {
   color:#9C8B45;
 }
 
+/* orientamento verticale */
+@media only screen and (max-width: 600px) and (orientation: portrait) {
+    .manifesto-left {
+        position: static;
+}
+}
 .manifesto-title {
   font-size: clamp(3.5rem, 6vw, 5.5rem);
   font-weight: 700;
