@@ -856,7 +856,7 @@ h2.il-numero-zero-titolo {
     }
 
     .colonna-mobile-wrapper .colonna-unica {
-        animation: scorri-su 30s linear infinite;
+        animation: scorri-su 10s linear infinite;
     }
 }
 
@@ -893,6 +893,10 @@ h2.il-numero-zero-titolo {
     .manifesto-left {
         position: static;
 }
+    .manifesto-container {
+        flex-direction: column;
+        display:flex;
+    }
 }
 .manifesto-title {
   font-size: clamp(3.5rem, 6vw, 5.5rem);
@@ -1059,7 +1063,9 @@ a.nodo-svg:hover text {
 
 /* orientamento verticale */
 @media only screen and (max-width: 767px) and (orientation: portrait) {
-    .mappa-header h1 {font-size: 40px}
+    .mappa-header h1 {
+        font-size: 40px;
+    }
 }
 
 /* chi siamo */
