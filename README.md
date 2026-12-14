@@ -14,8 +14,6 @@ ArteSettima is an independent film criticism magazine founded in 2016 as an onli
 
 - Low-resolution imagery
 
-![](./media/image1.png){width="2.300197944006999in" height="1.8536581364829396in"}
-
 - No dedicated print magazine showcase and purchase funnel
 
 - Low interactivity
