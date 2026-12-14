@@ -946,6 +946,14 @@ h2.il-numero-zero-titolo {
         width: 80%;
         height: auto;
     }
+    .contatti .manifesto-right p {
+        margin: 12px;
+    }
+    .contatti {
+        flex-direction: column;
+        display:grid;
+        grid-template-columns: 1fr;
+    }
 }
 
 .header-menu {
