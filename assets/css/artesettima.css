@@ -888,16 +888,6 @@ h2.il-numero-zero-titolo {
   color:#9C8B45;
 }
 
-/* orientamento verticale */
-@media only screen and (max-width: 600px) and (orientation: portrait) {
-    .manifesto-left {
-        position: static;
-}
-    .manifesto-container {
-        flex-direction: column;
-        display:flex;
-    }
-}
 .manifesto-title {
   font-size: clamp(3.5rem, 6vw, 5.5rem);
   font-weight: 700;
@@ -936,6 +926,27 @@ h2.il-numero-zero-titolo {
   font-family: 'IBM Plex Mono', 'Courier New', monospace;
   border-top: 1px solid rgba(206, 170, 112, 0.5);
   }
+
+  /* orientamento verticale */
+@media only screen and (max-width: 600px) and (orientation: portrait) {
+    .manifesto-left {
+        position: static;
+}
+    .manifesto-container {
+        flex-direction: column;
+        display:grid;
+        grid-template-columns: 1fr;
+    }
+    .manifesto-right p {
+        margin: 12px;
+    }
+
+    .manifesto-right iframe {
+        display: block;
+        width: 80%;
+        height: auto;
+    }
+}
 
 .header-menu {
     background-color: black;
