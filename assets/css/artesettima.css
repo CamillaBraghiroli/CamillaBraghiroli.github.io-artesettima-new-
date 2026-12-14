@@ -589,6 +589,7 @@ h2.il-numero-zero-titolo {
         margin: 0;
         padding: 0;
         text-align: center;
+        display: flex;
     }
     .footer-3 {
         font-size: 13px;
@@ -598,12 +599,14 @@ h2.il-numero-zero-titolo {
         margin: 0;
         padding: 0;
         text-align: center;
+        display: flex;
     }
     .footer-section{
         padding: 0 15px;
         display: flex;
         flex-wrap: wrap; /* le sezioni possono andare a capo*/
         justify-content: space-between;
+        flex-direction: column;
     }
     .footer-2 {
         order: 1;
@@ -612,15 +615,22 @@ h2.il-numero-zero-titolo {
         margin: 0;
         padding: 0;
         text-align: center;
+        display: flex;
     }
     .social {
         gap: 15px;
+        overflow: visible;
     }
     .social a {
-    width: 15px;
-    height: 15px;
+    width: 28px;        /* area cliccabile */
+    height: 28px;
     }
-    .footer.footer-section .informazioni{
+
+    .social a svg {
+    width: 18px;        /* grandezza visiva delle icone */
+    height: 18px;
+}
+    .informazioni{
         gap: 24px;
 }
 }
@@ -1047,6 +1057,10 @@ a.nodo-svg:hover text {
     fill: #EDE3D3;     
 }
 
+/* orientamento verticale */
+@media only screen and (max-width: 767px) and (orientation: portrait) {
+    .mappa-header h1 {font-size: 46px}
+}
 
 /* chi siamo */
 .gruppo-redazione {
