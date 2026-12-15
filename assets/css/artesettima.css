@@ -378,8 +378,7 @@ font-family: 'Inter Tight', system-ui, sans-serif;
     min-height: 100vh;
     clip-path: inset(0 0 0 0);
 
-    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.35)), 
-                      url('../imgs/video-artesettima-ezgif.com-video-to-gif-converter_2.gif');
+    background-image: url('../imgs/video-artesettima-ezgif.com-video-to-gif-converter_2.gif');
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
