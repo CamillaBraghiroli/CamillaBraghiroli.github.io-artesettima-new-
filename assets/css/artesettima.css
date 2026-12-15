@@ -903,14 +903,6 @@ h2.il-numero-zero-titolo {
         width: 80%;
         height: auto;
     }
-    .contatti .manifesto-right p {
-        margin: 12px;
-    }
-    .contatti {
-        flex-direction: column;
-        display:grid;
-        grid-template-columns: 1fr;
-    }
 }
 
 .header-menu {
@@ -1065,7 +1057,17 @@ a.nodo-svg:hover text {
   gap: 5rem;
   align-items: start; 
 }
-
+  /* orientamento verticale */
+@media only screen and (max-width: 600px) and (orientation: portrait) {
+    .contatti {
+        flex-direction: column;
+        display:grid;
+        grid-template-columns: 1fr;
+    }
+    .contatti .manifesto-right p {
+        margin: 12px;
+    }
+}
 /* magazine */
 .magazine {
     width: 75%;         
