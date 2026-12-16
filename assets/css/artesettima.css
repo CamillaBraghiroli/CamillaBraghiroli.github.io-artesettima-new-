@@ -167,9 +167,9 @@ font-family: 'Inter Tight', system-ui, sans-serif;
 }
 
 .info-sotto-titolo {
-color: #5B2B3D;
-text-align: left;
-margin-top: 45px;
+    color: #5B2B3D;
+    text-align: left;
+    margin-top: 45px;
     margin-left: 40px;
     font-family: 'IBM Plex Mono', 'Courier New', monospace;
     letter-spacing: 0.08em;
@@ -197,7 +197,7 @@ margin-top: 45px;
 
 @media only screen and (max-width: 600px) and (orientation: portrait) {
     .bottone { 
-    margin: 20px auto 0;
+    margin: 20px auto 10px;
     display: block;
     width: fit-content; 
     padding: 10px 30px; 
@@ -421,8 +421,6 @@ font-family: 'Inter Tight', system-ui, sans-serif;
     font-family: 'Inter Tight', system-ui, sans-serif;
     font-size: 38px;
     line-height: 2rem;
-    align-items: center;
-    justify-content: center;
 }
 
 .gif-content a,
