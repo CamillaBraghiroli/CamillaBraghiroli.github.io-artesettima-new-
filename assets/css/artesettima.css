@@ -667,9 +667,9 @@ h2.il-numero-zero-titolo {
     z-index: 50;
     display: flex;
     justify-content: space-between; /* Spinge HOME a sinistra e ricerca a destra */
-    align-items: center;            /* stessa altezza */
+    align-items: center; /* stessa altezza */
     padding: 25px 40px;
-    pointer-events: none;           /* Permette di cliccare/scorrere le foto nello spazio vuoto centrale. rende il contenitore  "trasparente" ai clic, al tocco e al cursore del mouse */
+    pointer-events: none; /* Permette di cliccare/scorrere le foto nello spazio vuoto centrale. rende il contenitore  "trasparente" ai clic, al tocco e al cursore del mouse */
 }
 
 .tasto-home,
@@ -685,7 +685,7 @@ h2.il-numero-zero-titolo {
     text-decoration: none;
     color: #EDE3D3;
     background-color: rgba(0, 0, 0, 0.75);
-    backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px); /*blur effect of the area behind the element -> deve essere combinato con un background color semitrasparente */
     padding: 10px 18px;
     border: 1px solid rgba(237, 227, 211, 0.3);
     transition: all 0.3s ease;
@@ -705,9 +705,9 @@ h2.il-numero-zero-titolo {
     background-color: rgba(0, 0, 0, 0.75);
     backdrop-filter: blur(6px);
     padding: 10px 16px;
-    border: 1px solid rgba(237, 227, 211, 0.3);
+    border: 1px solid rgba(237, 227, 211, 0.3); /* bordo semitrasparente al 30% = lascia intravedere quello che c'è dietro al 70% */
     width: 240px;
-    outline: none;
+    outline: none; /* removes the outline drawn outside an element's border */
     transition: all 0.3s ease;
 }
 
@@ -715,8 +715,8 @@ h2.il-numero-zero-titolo {
     color: rgba(237, 227, 211, 0.6);
 }
 
-.search-box input:focus {
-    width: 290px;
+.search-box input:focus { /* bisogna mettere se si mette outline:none */
+    width: 290px; /* it gets 50px larger when you click it */
     border-color: #9C8B45;
     background-color: rgba(0, 0, 0, 0.9);
 }
@@ -737,7 +737,7 @@ h2.il-numero-zero-titolo {
     width: 100%;
     overflow: hidden;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, 1fr); 
     gap: 20px;
     padding: 0 20px;
     align-items: start;
@@ -747,8 +747,8 @@ h2.il-numero-zero-titolo {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    will-change: transform; 
-    backface-visibility: hidden;
+    will-change: transform; /*ottimizzazione per la fluidità delle immagini*/
+    backface-visibility: hidden; /*ottimizzazione per la fluidità delle immagini*/
 }
 
 
@@ -765,12 +765,12 @@ h2.il-numero-zero-titolo {
     height: 100%;
     object-fit: cover;
     display: block;
-    filter: grayscale(20%);
+    filter: grayscale(20%); /* desaturates the image's colors in order to standardize the images */
     transition: transform 0.4s ease, filter 0.4s ease;
 }
 
 .scheda-regista:hover img {
-    transform: scale(1.04);
+    transform: scale(1.04); /* scales the element up by 4% of its original size */
 }
 
 .scheda-regista span {
