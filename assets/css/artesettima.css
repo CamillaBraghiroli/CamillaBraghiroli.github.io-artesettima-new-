@@ -4,20 +4,20 @@
     box-sizing: border-box;
 }
 html, body {
-    max-width: 100%;
-    overflow-x: clip; /*elimina bordo bianco sulla destra*/
-    scroll-behavior: smooth;
+    max-width: 100%; /* prevents the page from exceeding the screen widht */
+    overflow-x: clip; /*elimina bordo bianco sulla destra - eliminates sideways scrolling*/
+    scroll-behavior: smooth; /* smooth animated scroll when clicking internal link */
 }
 
 .hero-image {
     background-image: url(../imgs/cover.png);
-    background-size: cover;
-    background-position: -11px center;
+    background-size: cover; /* fill the entire section without distortion */
+    background-position: -11px center; /* shifted to the left */
     position: relative;
     min-height: 100vh;
     overflow: hidden;
     max-width: 100%;
-    transform: scale(1.03); 
+    transform: scale(1.03); /* it slightly zooms the entire block (30%) -> to eliminate a white edge */
     
 }
 
@@ -35,7 +35,7 @@ font-family: 'Inter Tight', system-ui, sans-serif;
   letter-spacing: -0.06em;
   text-transform: uppercase;
   text-align: left;
-  white-space: nowrap;
+  white-space: nowrap; /* the text doesn't wrap */
   margin: 0;
     color: black;
 }
@@ -57,7 +57,7 @@ font-family: 'Inter Tight', system-ui, sans-serif;
 .logo{
     width: 90px;
     height: auto;
-    max-width: 100%;
+    max-width: 100%; 
     margin-top: 10px;
     margin-left: 10px;
     display: block;
@@ -75,18 +75,18 @@ font-family: 'Inter Tight', system-ui, sans-serif;
   text-transform: uppercase;
   width: 100%;
     position: relative;
-    z-index: 10;
+    z-index: 10; /* ensures the bar stayes layered above the other visual elements */
 }
 
 @media only screen and (max-width: 600px) and (orientation: portrait) {
     .top-bar {
         justify-content: space-between;
         font-size: 13px;
-        flex-wrap: wrap; /* fa andare sotto */
+        flex-wrap: wrap; /* fa andare sotto -> enables elements to wrap */
     }
     .brand-area {
         order: 1;
-        flex-shrink: 0;
+        flex-shrink: 0; /* keeps the element at its exact size without squeezing it*/
     }
     .logo {
         width: 80px;
@@ -117,7 +117,7 @@ font-family: 'Inter Tight', system-ui, sans-serif;
     }
     .brand-area {
         order: 1;
-        flex-shrink: 0;
+        flex-shrink: 0; /* keeps the element at its exact size without squeezing it*/
     }
     .logo {
         width: 80px;
@@ -163,7 +163,7 @@ font-family: 'Inter Tight', system-ui, sans-serif;
 .main-nav {
   display: flex;
   align-items: center;
-  gap: clamp(24px, 4vw, 65px);
+  gap: clamp(24px, 4vw, 65px); /* clamp= fluid and responsive dimensions, se lo schermo si rimpicciolisce si adatta per continuare ad occuparne il 5%*/
 }
 
 .info-sotto-titolo {
@@ -176,8 +176,8 @@ font-family: 'Inter Tight', system-ui, sans-serif;
 }
 
 .bottone {  
-    flex-shrink: 0;                 
-    white-space: nowrap;
+    flex-shrink: 0;   /* keeps the element at its exact size without squeezing it*/              
+    white-space: nowrap; /* the text doesn't wrap */
     font-family:'IBM Plex Mono', 'Courier New', monospace;
     letter-spacing: 0.08em;    
     padding: 15px 35px;  
@@ -186,8 +186,10 @@ font-family: 'Inter Tight', system-ui, sans-serif;
     background: #9C8B45;
     margin-bottom: 50px; 
     border: 1px solid black;
-    cursor: pointer;
-    transition: all 0.3s ease;
+    cursor: pointer; /* transforms the cursor into the pointing hand icon */
+    transition: all 0.3s ease; /* all= applied to every csss property that changes
+                                0.3s= transition duration
+                                ease= timing curve: starting slightly slow, accelerating and decelerating gently*/
     display: block; 
     width: fit-content; 
     margin-left: auto; 
@@ -241,7 +243,7 @@ font-family: 'Inter Tight', system-ui, sans-serif;
 
 .link-archivio,
 .link-archivio:visited {
-    display: inline-block;
+    display: inline-block; /* it behaves as a line but it can have its own margina nd padding*/
     font-family: 'IBM Plex Mono', 'Courier New', monospace;
     font-size: 18px;
     letter-spacing: 0.08em;
@@ -256,7 +258,7 @@ font-family: 'Inter Tight', system-ui, sans-serif;
 }
 
 .link-articolo img {
-    transition: filter 0.3s ease;
+    transition: filter 0.3s ease; /* the transition is applied only to filter*/
 }
 
 .link-articolo,
@@ -265,7 +267,7 @@ font-family: 'Inter Tight', system-ui, sans-serif;
     color: inherit;
 }
 .link-articolo:hover img {
-    filter: brightness(0.75);
+    filter: brightness(0.75); /* when the user hovers over the link the image gets 25% darker*/
 }
 
 .link-articolo:hover .titolo-principale {
@@ -306,8 +308,8 @@ font-family: 'Inter Tight', system-ui, sans-serif;
 }
 
 .img-laterale {
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
+    aspect-ratio: 4 / 3; /* it forces the image to have a 4:3 fixed proportion */
+    object-fit: cover; /* fa in modo che l'immagine riempia il riquadro 4:3 without stretching*/
     display: block;
     width: 100%;
 }
@@ -362,7 +364,7 @@ font-family: 'Inter Tight', system-ui, sans-serif;
 
 .articolo-principale {
     position: sticky;
-    top: 30px; /* Distanza dal bordo superiore dello schermo mentre scorre */
+    top: 30px; /* Distanza dal bordo superiore dello schermo mentre scorre - necessario per position sticky*/
 }
 
 @media (max-width: 600px) {
@@ -376,13 +378,13 @@ font-family: 'Inter Tight', system-ui, sans-serif;
     width: 100%;
     height: 100vh;
     min-height: 100vh;
-    clip-path: inset(0 0 0 0);
+    clip-path: inset(0 0 0 0); /* it clips the container edges */
 
     background-image: url('../imgs/video-artesettima-ezgif.com-video-to-gif-converter_2.gif');
-    background-size: cover;
-    background-position: center center;
+    background-size: cover; /* fill the entire box without distortion */
+    background-position: center center; /* centered orizontally and vertically */
     background-repeat: no-repeat;
-    background-attachment: fixed;
+    background-attachment: fixed; /* when the user scrolls down the content slides over the gif video */
 
     display: flex;
     align-items: flex-end;     /* scritta in basso */
@@ -458,9 +460,9 @@ h2.il-numero-zero-titolo {
 }
 
 .magazine-carousel .carousel-item img {
-    max-height: 70vh; 
+    max-height: 70vh; /* così rimane spazio per il titolo */
     width: 100%; 
-    object-fit: contain; 
+    object-fit: contain; /* ridimensiona l'immagine mantenendo tutte le sue proporzioni originali */
 }
 
 .sottotitolo {
@@ -485,7 +487,7 @@ h2.il-numero-zero-titolo {
 }
 
 .footer-section {
-    display: grid;
+    display: grid; /* to divide into columns and rows */
     grid-template-columns: 1fr auto 1fr;
     margin: 0;
     min-height: 150px;
@@ -504,7 +506,7 @@ h2.il-numero-zero-titolo {
      display: inline-block;
     font-family: 'IBM Plex Mono', 'Courier New', monospace;
     font-size: 18px;
-    justify-self: start;
+    justify-self: start; /* allineamento orizzontale di un singolo elemnto all'interno della griglia */
     height: 40px;
     color: #9C8B45;
 }
@@ -531,9 +533,9 @@ h2.il-numero-zero-titolo {
     height: 40px;
     margin: 0;
     display: grid;
-    place-items: center;
+    place-items: center; /* it includes align items and justify items */
     border-radius: 50%;
-    transition: transform .2s;
+    transition: transform .2s; /* rende fluida qualsiasi trasformazione */
     color: inherit;
     text-decoration: none;
 }
@@ -554,6 +556,7 @@ h2.il-numero-zero-titolo {
   navigation: auto;
 }
 
+/* it creates a cross fade */
 ::view-transition-old(root),
 ::view-transition-new(root) {
   animation-duration: 0.4s;
@@ -584,7 +587,7 @@ h2.il-numero-zero-titolo {
         padding: 0 15px;
         display: flex;
         flex-wrap: wrap; /* le sezioni possono andare a capo*/
-        justify-content: space-between;
+        justify-content: space-between; /*it distributes items along orizontal axis -> dividing equally the space*/
         flex-direction: column;
     }
     .footer-2 {

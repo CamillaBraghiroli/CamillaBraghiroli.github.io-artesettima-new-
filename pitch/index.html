@@ -252,10 +252,8 @@ style="width:4.50983in;height:2.51648in" /></p>
 directors scroll automatically in a continuous loop: the first and third
 columns scroll upwards, while the second and fourth scroll downwards.
 Hovering over a column pauses its animation and scales up the hovered
-director's image:</p>
-<p>.scheda-regista:hover img {</p>
-<p>transform: scale(1.04);</p>
-<p>}</p>
+director's image</p>
+<br>
 <p>At the top left, there is a button to return to the homepage, and on
 the top right, a search box.</p>
 <p><img src="./media/image20.png"
@@ -272,6 +270,8 @@ style="width:2.71429in;height:1.49754in" />
 <img
 src="./media/image22.png"
 style="width:3.03297in;height:2.36583in" /></p>
+<br>
+<p>To create an infinite loop effect with no blank gaps, when the column is duplicated twice: At 0% (translateY(0)) you see the first set of items; at 100% (translateY(-50%)), the column reaches -50%, meaning it has shifted up by exactly half its total height, placing the duplicated second half in the exact starting position of the first half. Then the animation resets back to 0%, making the loop completely invisible.</p>
 </div>
 
 <div id="newsletter-subscription"
