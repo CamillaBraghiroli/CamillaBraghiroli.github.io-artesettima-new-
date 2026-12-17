@@ -966,7 +966,7 @@ form {
   width: 100%;
   padding: 12px;
   margin: 8px 0;
-  display: inline-block;
+  display: inline-block; /* The element itself is formatted as an inline element, but you can apply height and width values */
   border: 1px solid #ccc;
   box-sizing: border-box;
 }
@@ -1058,9 +1058,8 @@ a.nodo-svg:hover text {
   /* orientamento verticale */
 @media only screen and (max-width: 600px) and (orientation: portrait) {
     .contatti {
+        display:flex;
         flex-direction: column;
-        display:grid;
-        grid-template-columns: 1fr;
     }
     .contatti .manifesto-right p {
         margin: 12px;
