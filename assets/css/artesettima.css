@@ -1059,7 +1059,7 @@ a.nodo-svg:hover text {
 @media only screen and (max-width: 600px) and (orientation: portrait) {
     .contatti {
         display:flex;
-        flex-direction: column;
+        flex-direction: column; /* it stacks items vertically, one beneath another */
     }
     .contatti .manifesto-right p {
         margin: 12px;
@@ -1071,8 +1071,7 @@ a.nodo-svg:hover text {
     max-width: 100%;
     height: auto;
     display: block;
-    margin: 0 auto;
-    margin-bottom: 2.2rem;
+    margin: 0 auto 2.2rem 0;
     position: center;
 }
 
@@ -1190,7 +1189,7 @@ font-family: 'IBM Plex Mono', 'Courier New', monospace;
     width: fit-content; 
 }
 .fest-btn:active {                     
-    transform: translateY(5px);
+    transform: translateY(5px); /* visually shifts the button 5 pixels downward along the vertical (y) axis */
 }
 
 .fest-btn:hover {
@@ -1208,7 +1207,7 @@ font-family: 'IBM Plex Mono', 'Courier New', monospace;
 }
 
 .infinite-carousel::-webkit-scrollbar {
-    display:none;
+    display:none; /* hides the scrollbar inside the carousel container */
 }
 
 .group {
@@ -1216,9 +1215,13 @@ font-family: 'IBM Plex Mono', 'Courier New', monospace;
     align-items: center;
     justify-content: center;
     gap:1em;
-    animation: spin 23s infinite linear;
+    animation: spin 23s infinite linear; /* drives the continuous auto-scrolling motion. 
+    spin= references the @keyframes spin rule -> translating the group from translateX(0) to translateX(-100%)
+    23s= one full loop duration
+    infinite= repeats the animation forever without stopping
+    linear= constant speed*/
     padding-right: 1em;
-    flex-shrink: 0;
+    flex-shrink: 0; 
 }
 
 .carousel-image {
@@ -1235,11 +1238,11 @@ font-family: 'IBM Plex Mono', 'Courier New', monospace;
 }
 
 .hero-image-chimera {
-    background-image: linear-gradient(
+    background-image: linear-gradient( /* vertical black gradient from bottom to top */ 
         to top,
-        rgba(0, 0, 0, 0.85) 0%,
-        rgba(0, 0, 0, 0.25) 50%,
-        rgba(0, 0, 0, 0) 100%
+        rgba(0, 0, 0, 0.85) 0%, /* at the bottom edge (0%), black is 85% opaque */
+        rgba(0, 0, 0, 0.25) 50%, /* at the vertical midpoint (50%), black is 25% opaque */
+        rgba(0, 0, 0, 0) 100% /* at the top edge (100%), it becomes 0% opaque */
     ),url(../imgs/chimera-articolo-cover.jpg);
     background-size: cover;
     background-position: center;
@@ -1353,7 +1356,7 @@ font-family: 'IBM Plex Mono', 'Courier New', monospace;
 
 .tassello img {
     position: absolute;
-    inset: 0;                 
+    inset: 0; /* it sets all four positioning offsets to 0 at once. stretch the content to all four edges, covering 100% of the surface.*/                
     width: 100%;
     height: 100%;
     object-fit: cover;         
@@ -1362,7 +1365,7 @@ font-family: 'IBM Plex Mono', 'Courier New', monospace;
 }
 
 .tassello:hover img {
-    transform: scale(1.04);
+    transform: scale(1.04); /* scales the image up by 4% from its original size */
 }
 
 .tassello::after {
@@ -1371,9 +1374,9 @@ font-family: 'IBM Plex Mono', 'Courier New', monospace;
     inset: 0;
     background: linear-gradient(
         to top,
-        rgba(0, 0, 0, 0.60) 0%,
-        rgba(0, 0, 0, 0.1) 55%,
-        rgba(0, 0, 0, 0) 100%
+        rgba(0, 0, 0, 0.60) 0%, /* 60% opaque black at the bottom edge */
+        rgba(0, 0, 0, 0.1) 55%, /* 10% opacity slightly past the midpoint */
+        rgba(0, 0, 0, 0) 100% /* fully transparent (0%) at the top edge */
     );
     z-index: 2;
 }
@@ -1447,9 +1450,9 @@ font-family: 'IBM Plex Mono', 'Courier New', monospace;
     letter-spacing: 0.08em;
     color: #EDE3D3;
     background-color: rgba(0, 0, 0, 0.75);
-    backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px); /* blur effect of the area behind the element */
     padding: 10px 16px;
-    border: 1px solid rgba(237, 227, 211, 0.3);
+    border: 1px solid rgba(237, 227, 211, 0.3); /* bordo semitrasparente al 30% = lascia intravedere quello che c'è sotto al 70%*/
     width: 240px;
     outline: none;
     transition: all 0.3s ease;
