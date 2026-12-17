@@ -537,6 +537,7 @@ h2.il-numero-zero-titolo {
     color: inherit;
     text-decoration: none;
 }
+
 .footer-section a,
 .footer-section a:visited,
 .footer-section a:active {
@@ -665,7 +666,7 @@ h2.il-numero-zero-titolo {
     justify-content: space-between; /* Spinge HOME a sinistra e ricerca a destra */
     align-items: center;            /* stessa altezza */
     padding: 25px 40px;
-    pointer-events: none;           /* Permette di cliccare/scorrere le foto nello spazio vuoto centrale */
+    pointer-events: none;           /* Permette di cliccare/scorrere le foto nello spazio vuoto centrale. rende il contenitore  "trasparente" ai clic, al tocco e al cursore del mouse */
 }
 
 .tasto-home,
